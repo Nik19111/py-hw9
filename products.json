@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "title": "Calvin Klein CK One",
+    "description": "Perfume from the beauty category, retrieved from DummyJSON",
+    "category": "beauty",
+    "price": 49.99,
+    "stock": 91,
+    "brand": "Calvin"
+  },
+  {
+    "id": 2,
+    "title": "Dolce Shine by Dolce",
+    "description": "Perfume from the beauty category, retrieved from DummyJSON",
+    "category": "beauty",
+    "price": 69.99,
+    "stock": 57,
+    "brand": "Dolce"
+  },
+  {
+    "id": 3,
+    "title": "Vitamin C Brightening Serum",
+    "description": "Serum from the beauty category, retrieved from DummyJSON",
+    "category": "beauty",
+    "price": 29.99,
+    "stock": 40,
+    "brand": "Vitamin"
+  },
+  {
+    "id": 4,
+    "title": "Dolce Gabbana Light Blue",
+    "description": "Eau de Toilette from the fragrances category, retrieved from DummyJSON",
+    "category": "fragrances",
+    "price": 89.99,
+    "stock": 30,
+    "brand": "Dolce"
+  },
+  {
+    "id": 5,
+    "title": "Chanel Bleu de Chanel",
+    "description": "Eau de Parfume from the fragrances category, retrieved from DummyJSON",
+    "category": "fragrances",
+    "price": 129.99,
+    "stock": 22,
+    "brand": "Chanel"
+  },
+  {
+    "id": 6,
+    "title": "Azzaro Wanted for Men",
+    "description": "Eau de Toilette from the fragrances category, retrieved from DummyJSON",
+    "category": "fragrances",
+    "price": 79.99,
+    "stock": 35,
+    "brand": "Azzaro"
+  },
+  {
+    "id": 7,
+    "title": "Wooden Kitchen Table",
+    "description": "Table from the furniture category, retrieved from DummyJSON",
+    "category": "furniture",
+    "price": 249.99,
+    "stock": 12,
+    "brand": "Wooden"
+  },
+  {
+    "id": 8,
+    "title": "Modern Oak Chair",
+    "description": "Chair from the furniture category, retrieved from DummyJSON",
+    "category": "furniture",
+    "price": 89.99,
+    "stock": 25,
+    "brand": "Modern"
+  },
+  {
+    "id": 9,
+    "title": "Comfortable Sofa Bed",
+    "description": "Sofa from the furniture category, retrieved from DummyJSON",
+    "category": "furniture",
+    "price": 499.99,
+    "stock": 8,
+    "brand": "Comfortable"
+  },
+  {
+    "id": 10,
+    "title": "Green Apple",
+    "description": "Fruit from the groceries category, retrieved from DummyJSON",
+    "category": "groceries",
+    "price": 1.49,
+    "stock": 120,
+    "brand": "Green"
+  },
+  {
+    "id": 11,
+    "title": "Whole Wheat Bread",
+    "description": "Bakery from the groceries category, retrieved from DummyJSON",
+    "category": "groceries",
+    "price": 2.99,
+    "stock": 45,
+    "brand": "Whole"
+  },
+  {
+    "id": 12,
+    "title": "Cheddar Cheese 500g",
+    "description": "Dairy from the groceries category, retrieved from DummyJSON",
+    "category": "groceries",
+    "price": 6.49,
+    "stock": 30,
+    "brand": "Cheddar"
+  },
+  {
+    "id": 13,
+    "title": "Minimalist Wall Clock",
+    "description": "Clock from the home-decoration category, retrieved from DummyJSON",
+    "category": "home-decoration",
+    "price": 34.99,
+    "stock": 60,
+    "brand": "Minimalist"
+  },
+  {
+    "id": 14,
+    "title": "Ceramic Flower Vase",
+    "description": "Vase from the home-decoration category, retrieved from DummyJSON",
+    "category": "home-decoration",
+    "price": 19.99,
+    "stock": 80,
+    "brand": "Ceramic"
+  },
+  {
+    "id": 15,
+    "title": "Scented Soy Candle",
+    "description": "Candle from the home-decoration category, retrieved from DummyJSON",
+    "category": "home-decoration",
+    "price": 12.99,
+    "stock": 100,
+    "brand": "Scented"
+  },
+  {
+    "id": 16,
+    "title": "Steel Water Bottle",
+    "description": "Bottle from the kitchen-accessories category, retrieved from DummyJSON",
+    "category": "kitchen-accessories",
+    "price": 14.99,
+    "stock": 90,
+    "brand": "Steel"
+  },
+  {
+    "id": 17,
+    "title": "Non-stick Frying Pan",
+    "description": "Cookware from the kitchen-accessories category, retrieved from DummyJSON",
+    "category": "kitchen-accessories",
+    "price": 29.99,
+    "stock": 50,
+    "brand": "Non-stick"
+  },
+  {
+    "id": 18,
+    "title": "Bamboo Cutting Board",
+    "description": "Utensil from the kitchen-accessories category, retrieved from DummyJSON",
+    "category": "kitchen-accessories",
+    "price": 9.99,
+    "stock": 70,
+    "brand": "Bamboo"
+  }
+]
